@@ -3,6 +3,7 @@
 namespace ShuvroRoy\FilamentSpatieLaravelBackup\Pages;
 
 use Filament\Actions\Action;
+use Filament\Facades\Filament;
 use Filament\Notifications\Notification;
 use Filament\Pages\Page;
 use Illuminate\Contracts\Support\Htmlable;
@@ -55,8 +56,13 @@ class Backups extends Page
                 ->button()
                 ->label(__('filament-spatie-backup::backup.pages.backups.actions.create_backup'))
                 ->action('openOptionModal')
-                ->visible(auth()->user()->can('create-backup')),
+                ->visible($this->canCreateBackup()),
         ];
+    }
+
+    private function canCreateBackup(): bool
+    {
+        return Filament::auth()->user()?->can('create-backup') ?? false;
     }
 
     public function openOptionModal(): void
@@ -66,6 +72,8 @@ class Backups extends Page
 
     public function create(string $option = ''): void
     {
+        abort_unless($this->canCreateBackup(), 403);
+
         /** @var FilamentSpatieLaravelBackupPlugin $plugin */
         $plugin = filament()->getPlugin('filament-spatie-backup');
 
