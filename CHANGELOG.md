@@ -2,6 +2,23 @@
 
 All notable changes to `filament-spatie-laravel-backup` will be documented in this file.
 
+## v3.4.1 - 2026-12-25
+
+### What's Changed
+
+* chore(deps): bump dependabot/fetch-metadata from 2.5.0 to 3.0.0 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/119
+* chore(deps): bump dependabot/fetch-metadata from 3.0.0 to 3.1.0 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/120
+* fix: respect app timezone when formatting backup dates by @grafst in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/121
+* chore(deps): bump actions/checkout from 6 to 7 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/122
+* Add ->cluster(Clustername::class) functionality by @meniv-nl in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/123
+* feat: translate 'No backups present' for all languages by @grafst in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/117
+
+### New Contributors
+
+* @meniv-nl made their first contribution in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/123
+
+**Full Changelog**: https://github.com/shuvroroy/filament-spatie-laravel-backup/compare/v3.4.0...v3.4.1
+
 ## v4.2.2 - 2026-12-25
 
 ### What's Changed
