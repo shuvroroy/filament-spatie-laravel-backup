@@ -51,6 +51,13 @@ jobs:
           echo "::add-matcher::${{ runner.tool_cache }}/php.json"
           echo "::add-matcher::${{ runner.tool_cache }}/phpunit.json"
 
+      # Remove once a patched OpenSpout release supports PHP 8.2.
+      - name: Allow the OpenSpout reader advisory in PHP 8.2 tests
+        if: matrix.php == '8.2'
+        shell: bash
+        run: &allow-openspout-php82 |
+          composer config --json --merge policy.advisories.ignore-id '{"PKSA-fzw3-cjhk-3239":"PHP 8.2 CI only. These tests do not use the affected OpenSpout ODS or XLSX readers."}'
+
       - name: Install dependencies
         run: |
           composer require --dev "laravel/framework:${{ matrix.laravel }}" "orchestra/testbench:${{ matrix.testbench }}" --no-interaction --no-update
@@ -80,6 +87,9 @@ jobs:
           php-version: 8.2
           extensions: dom, curl, libxml, mbstring, zip, pcntl, pdo, sqlite, pdo_sqlite, bcmath, soap, intl, gd, exif, iconv, imagick, fileinfo
           coverage: none
+
+      - name: Allow the OpenSpout reader advisory in PHP 8.2 tests
+        run: *allow-openspout-php82
 
       - name: Install pinned compatibility dependencies
         run: |
