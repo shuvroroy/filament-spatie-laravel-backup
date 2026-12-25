@@ -370,17 +370,17 @@ class FilamentSpatieLaravelBackup
     }
 
     /**
-     * @return array<int, StorageAttributes|string>
+     * @return array<StorageAttributes|string>
      */
     protected static function listBackupAttributes(Filesystem $filesystem, string $backupName): array
     {
         if ($filesystem instanceof FilesystemAdapter) {
-            return array_values($filesystem->getDriver()
+            return $filesystem->getDriver()
                 ->listContents($backupName, true)
-                ->toArray());
+                ->toArray();
         }
 
-        return array_values($filesystem->allFiles($backupName));
+        return $filesystem->allFiles($backupName);
     }
 
     protected static function isBackupFile(string $path, ?string $mimeType = null): bool
