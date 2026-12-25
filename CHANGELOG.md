@@ -2,18 +2,34 @@
 
 All notable changes to `filament-spatie-laravel-backup` will be documented in this file.
 
+## v4.2.2 - 2026-12-25
+
+### What's Changed
+
+* chore(deps): bump stefanzweifel/changelog-updater-action from 1.12.0 to 1.13.3 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/158
+* chore(deps): bump stefanzweifel/git-auto-commit-action from 7.2.1 to 7.3.1 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/163
+* chore(deps): bump stefanzweifel/changelog-updater-action from 1.13.3 to 1.13.4 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/164
+* chore(deps-dev): bump postcss from 8.5.33 to 8.5.35 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/165
+* Add Bengali (bn) translation by @rabbybubun in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/161
+
+### New Contributors
+
+* @rabbybubun made their first contribution in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/161
+
+**Full Changelog**: https://github.com/shuvroroy/filament-spatie-laravel-backup/compare/v4.2.1...v4.2.2
+
 ## v4.1.0 - 2026-10-18
 
 ### What's Changed
 
-* chore(deps-dev): bump cssnano from 8.0.7 to 8.0.8 by @dependabot[bot] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/133
-* chore(deps-dev): bump cssnano from 8.0.8 to 9.0.1 by @dependabot[bot] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/134
-* chore(deps-dev): bump cssnano from 9.0.1 to 9.0.3 by @dependabot[bot] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/135
-* chore(deps-dev): bump postcss-cli from 11.0.1 to 12.0.0 by @dependabot[bot] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/136
-* chore(deps-dev): bump cssnano from 9.0.3 to 9.0.4 by @dependabot[bot] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/138
-* chore(deps-dev): bump cssnano from 9.0.4 to 9.0.5 by @dependabot[bot] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/139
-* chore(deps-dev): bump postcss-nesting from 14.0.1 to 14.0.2 by @dependabot[bot] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/141
-* chore(deps-dev): bump cssnano from 9.0.5 to 9.2.2 by @dependabot[bot] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/142
+* chore(deps-dev): bump cssnano from 8.0.7 to 8.0.8 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/133
+* chore(deps-dev): bump cssnano from 8.0.8 to 9.0.1 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/134
+* chore(deps-dev): bump cssnano from 9.0.1 to 9.0.3 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/135
+* chore(deps-dev): bump postcss-cli from 11.0.1 to 12.0.0 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/136
+* chore(deps-dev): bump cssnano from 9.0.3 to 9.0.4 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/138
+* chore(deps-dev): bump cssnano from 9.0.4 to 9.0.5 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/139
+* chore(deps-dev): bump postcss-nesting from 14.0.1 to 14.0.2 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/141
+* chore(deps-dev): bump cssnano from 9.0.5 to 9.2.2 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/142
 * fix: stream large backup downloads outside Livewire by @shuvroroy in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/144
 
 **Full Changelog**: https://github.com/shuvroroy/filament-spatie-laravel-backup/compare/v4.0.2...v4.1.0
@@ -22,9 +38,9 @@ All notable changes to `filament-spatie-laravel-backup` will be documented in th
 
 ### What's Changed
 
-* chore(deps-dev): bump cssnano from 6.1.2 to 8.0.7 by @dependabot[bot] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/129
-* chore(deps-dev): bump postcss-nesting from 12.1.5 to 14.0.1 by @dependabot[bot] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/130
-* chore(deps-dev): bump postcss-cli from 10.1.0 to 11.0.1 by @dependabot[bot] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/131
+* chore(deps-dev): bump cssnano from 6.1.2 to 8.0.7 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/129
+* chore(deps-dev): bump postcss-nesting from 12.1.5 to 14.0.1 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/130
+* chore(deps-dev): bump postcss-cli from 10.1.0 to 11.0.1 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/131
 
 **Full Changelog**: https://github.com/shuvroroy/filament-spatie-laravel-backup/compare/v4.0.1...v4.0.2
 
@@ -73,7 +89,7 @@ All notable changes to `filament-spatie-laravel-backup` will be documented in th
 ### What's Changed
 
 * add more configurability: icon, label, navigationGroup by @grafst in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/105
-* chore(deps): bump ramsey/composer-install from 3 to 4 by @dependabot[bot] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/115
+* chore(deps): bump ramsey/composer-install from 3 to 4 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/115
 * chore(deps): add Laravel 13 compatibility (spatie/laravel-backup ^10.0) by @inerba in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/116
 
 ### New Contributors
@@ -87,8 +103,8 @@ All notable changes to `filament-spatie-laravel-backup` will be documented in th
 
 ### What's Changed
 
-* chore(deps): bump actions/checkout from 5 to 6 by @dependabot[bot] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/108
-* chore(deps): bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot[bot] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/112
+* chore(deps): bump actions/checkout from 5 to 6 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/108
+* chore(deps): bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/112
 * chore: add support for filament 5 by @arthurpar06 in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/113
 
 **Full Changelog**: https://github.com/shuvroroy/filament-spatie-laravel-backup/compare/v3.2.0...v3.3.0
@@ -97,8 +113,8 @@ All notable changes to `filament-spatie-laravel-backup` will be documented in th
 
 ### What's Changed
 
-* chore(deps): bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot[bot] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/107
-* [Bug]: Tables aren't stacked by @shuvroroy in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/111
+* chore(deps): bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot\[bot\] in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/107
+* \[Bug\]: Tables aren't stacked by @shuvroroy in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/111
 * Feature: Create backup permission by @mefenlon in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/109
 
 ### New Contributors
@@ -329,7 +345,7 @@ All notable changes to `filament-spatie-laravel-backup` will be documented in th
 
 ### What's Changed
 
-- [FR] Create backup.php by @nicolasbaud in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/25
+- \[FR\] Create backup.php by @nicolasbaud in https://github.com/shuvroroy/filament-spatie-laravel-backup/pull/25
 
 ### New Contributors
 
