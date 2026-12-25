@@ -75,8 +75,13 @@ class Backups extends Page
                 ->button()
                 ->label(__('filament-spatie-backup::backup.pages.backups.actions.create_backup'))
                 ->action('openOptionModal')
-                ->visible(auth()->user()?->can('create-backup') ?? false),
+                ->visible($this->canCreateBackup()),
         ];
+    }
+
+    private function canCreateBackup(): bool
+    {
+        return Filament::auth()->user()?->can('create-backup') ?? false;
     }
 
     public function openOptionModal(): void
@@ -86,6 +91,8 @@ class Backups extends Page
 
     public function create(string $type = BackupType::DATABASE_AND_FILES->value): void
     {
+        abort_unless($this->canCreateBackup(), 403);
+
         $backupType = BackupType::tryFrom($type);
 
         if ($backupType === null) {
